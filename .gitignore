@@ -1,0 +1,35 @@
+# Великі файли
+*.mp4
+*.zip
+*.pdf
+*.docx
+
+# Папки з даними
+data/
+__pycache__/
+results/
+
+# Моделі
+*.h5
+*.keras
+*.pb
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Службові файли
+.claude/
+*.txt
+.env
+credentials.json
+
+# Системні файли
+.DS_Store
+Thumbs.db
